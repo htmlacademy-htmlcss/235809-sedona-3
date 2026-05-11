@@ -7,7 +7,7 @@
 </head>
 
 <body>
-  <header class="page-header">
+  <header class="page-header" data-test="header">
     <nav class="navigation">
       <a class="navigation-logo" href="index.html">
         <img class="logo-image" src="#" width="140" height="70" alt="Логотип «Седона»">
@@ -43,7 +43,7 @@
     </nav>
   </header>
 
-  <main class="main-inner">
+  <main class="main-inner" data-test="main">
     <header class="inner-header">
       <h1 class="inner-header-title">Гостиницы Седоны</h1>
 
@@ -59,10 +59,10 @@
       </ul>
     </header>
 
-    <section class="catalog-result">
+    <section class="catalog-result" data-test="catalog">
       <h2 class="visually-hidden">Список гостиниц с фильтрами</h2>
 
-      <form class="catalog-filter" action="https://echo.htmlacademy.ru/" method="get">
+      <form class="catalog-filter" action="https://echo.htmlacademy.ru/" method="get" data-test="filter">
         <fieldset class="catalog-filter-group">
           <legend class="catalog-filter-title">Инфраструктура:</legend>
           <ul class="catalog-filter-list">
@@ -243,8 +243,8 @@
     </section>
   </main>
 
-  <footer class="page-footer">
-    <section class="newsletter">
+  <footer class="page-footer" data-test="footer">
+    <section class="newsletter" data-test="subscribe">
       <h2 class="newsletter-title">Подпишитесь на рассылку</h2>
       <p class="newsletter-text">Только полезная информация и никакого спама, честное бойскаутское!</p>
       <form class="newsletter-form" action="https://echo.htmlacademy.ru/" method="post">
