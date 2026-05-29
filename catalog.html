@@ -4,6 +4,7 @@
 <head>
   <meta charset="utf-8">
   <title>HTML Academy: Седона</title>
+  <link rel="stylesheet" href="styles/styles.css">
 </head>
 
 <body>
@@ -18,7 +19,7 @@
           <a class="navigation-link" href="index.html">Главная</a>
         </li>
         <li class="navigation-item">
-          <a class="navigation-link" href="#">О седоне</a>
+          <a class="navigation-link" href="#">О Седоне</a>
         </li>
         <li class="navigation-item">
           <a class="navigation-link navigation-link-current" href="#" aria-current="page">Гостиницы</a>
@@ -37,7 +38,7 @@
           </a>
         </li>
         <li class="navigation-item">
-          <a class="button navigation-link" href="#">Хочу сюда!</a>
+          <button class="button" type="button">Хочу сюда!</button>
         </li>
       </ul>
     </nav>
@@ -115,7 +116,7 @@
           <fieldset class="catalog-filter-group">
             <legend class="catalog-filter-title">Стоимость, ₽:</legend>
           </fieldset>
-          <button class="button" type="submit">Применить</button>
+          <button class="button button-blue" type="submit">Применить</button>
           <button class="button button-reset" type="reset">Сбросить</button>
         </form>
       </section>
@@ -159,11 +160,11 @@
         <span>Гостиница</span>
         <span>От 4000 ₽</span>
         <a class="button" href="#">Подробнее</a>
-        <button class="button" type="button">В избранное</button>
+        <button class="button button-blue" type="button">В избранное</button>
         <div class="catalog-stars">
           <span class="visually-hidden">4 звезды</span>
         </div>
-        <span>Рейтинг: 8,5</span>
+        <span class="catalog-rating">Рейтинг: 8,5</span>
       </li>
 
       <li class="catalog-item">
@@ -174,11 +175,11 @@
         <span>Гостиница</span>
         <span>От 5000 ₽</span>
         <a class="button" href="#">Подробнее</a>
-        <button class="button" type="button">В избранное</button>
+        <button class="button button-in-favorites" type="button">В избранное</button>
         <div class="catalog-stars">
           <span class="visually-hidden">4 звезды</span>
         </div>
-        <span>Рейтинг: 9,2</span>
+        <span class="catalog-rating">Рейтинг: 9,2</span>
       </li>
       <li class="catalog-item">
         <a class="catalog-link" href="#">
@@ -188,11 +189,11 @@
         <span>Гостиница</span>
         <span>От 2500 ₽</span>
         <a class="button" href="#">Подробнее</a>
-        <button class="button" type="button">В избранное</button>
+        <button class="button button-blue" type="button">В избранное</button>
         <div class="catalog-stars">
           <span class="visually-hidden">3 звезды</span>
         </div>
-        <span>Рейтинг: 6,9</span>
+        <span class="catalog-rating">Рейтинг: 6,9</span>
       </li>
       <li class="catalog-item">
         <a class="catalog-link" href="#">
@@ -202,11 +203,11 @@
         <span>Гостиница</span>
         <span>От 1500 ₽</span>
         <a class="button" href="#">Подробнее</a>
-        <button class="button" type="button">В избранное</button>
+        <button class="button button-blue" type="button">В избранное</button>
         <div class="catalog-stars">
           <span class="visually-hidden">2 звезды</span>
         </div>
-        <span>Рейтинг: 5,0</span>
+        <span class="catalog-rating">Рейтинг: 5,0</span>
       </li>
     </ul>
 
